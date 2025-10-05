@@ -1,0 +1,10 @@
+{
+  "log_file": "user_activity.log",
+  "max_log_entries": 10000,
+  "auto_save_interval": 60,
+  "monitor_keyboard": true,
+  "monitor_mouse": true,
+  "log_mouse_moves": false,
+  "log_key_presses": true,
+  "log_mouse_clicks": true
+}
